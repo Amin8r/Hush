@@ -1,0 +1,351 @@
+/* ---- Icon-Only Top Bar Tray ---- */
+.lp-tray-bin {
+    padding: 0 5px;
+}
+
+.lp-tray-icon {
+    color: rgba(245, 247, 252, 0.92);
+}
+
+/* ---- Dynamic Island Pill (Cairo Rendered) ---- */
+.lp-island {
+    background-color: transparent;
+    border: none;
+    box-shadow: none;
+    border-radius: 999px;
+    font-family: "SF Pro Text", "SF Pro Display", "Inter", "Adwaita Sans", sans-serif;
+}
+
+.lp-island-inner {
+    spacing: 8px;
+}
+
+.lp-island-center {
+    spacing: 1px;
+}
+
+.lp-island-title-row {
+    spacing: 6px;
+}
+
+.lp-island-title {
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.lp-island-sub {
+    color: rgba(235, 235, 245, 0.68);
+}
+
+/* ---- Strip Default GNOME Shell Popover Backdrop & Dark Outer Glow ---- */
+.lp-boxpointer {
+    -arrow-background-color: transparent;
+    -arrow-border-color: transparent;
+    -arrow-border-width: 0px;
+    -arrow-border-radius: 0px;
+    -arrow-base: 0px;
+    -arrow-rise: 0px;
+    background-color: transparent;
+    border: none;
+    box-shadow: none;
+}
+
+.lp-boxpointer .popup-menu-content,
+.lp-menu-box {
+    background-color: transparent;
+    border: none;
+    box-shadow: none;
+    padding: 0px;
+    margin: 0px;
+}
+
+.lp-root-item {
+    padding: 0px;
+    margin: 0px;
+    background-color: transparent;
+}
+
+/* ---- Primary Liquid Glass Sheet (GPU Shader Backdrop + Flat HIG Content) ---- */
+.lp-glass-shell {
+    border-radius: 28px;
+    background-color: transparent;
+}
+
+/* Automatic fallback if GPU shader is ever unavailable */
+.lp-glass-fallback {
+    border-radius: 28px;
+    background-gradient-direction: vertical;
+    background-gradient-start: rgba(34, 38, 48, 0.88);
+    background-gradient-end: rgba(18, 20, 28, 0.92);
+    border: 1px solid rgba(255, 255, 255, 0.24);
+}
+
+.lp-glass-card {
+    width: 344px;
+    padding: 16px;
+    spacing: 12px;
+    background-color: transparent;
+    font-family: "SF Pro Text", "SF Pro Display", "Inter", "Adwaita Sans", sans-serif;
+}
+
+.lp-page {
+    spacing: 10px;
+}
+
+/* ---- Apple HIG Typography ---- */
+.lp-header {
+    spacing: 8px;
+    padding: 0 2px;
+}
+
+.lp-title {
+    font-family: "SF Pro Display", "SF Pro Text", "Inter", "Adwaita Sans", sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.96);
+}
+
+.lp-subtitle {
+    font-size: 12px;
+    font-weight: 400;
+    color: rgba(235, 235, 245, 0.62);
+}
+
+.lp-status-pill {
+    font-size: 11px;
+    font-weight: 600;
+    color: rgba(235, 235, 245, 0.72);
+    padding: 4px 11px;
+    border-radius: 999px;
+    background-color: rgba(255, 255, 255, 0.10);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.lp-status-pill:checked {
+    color: #30d158;
+    background-color: rgba(48, 209, 88, 0.16);
+    border-color: rgba(48, 209, 88, 0.36);
+}
+
+/* ---- Razor-Thin Apple Hairline Divider ---- */
+.lp-hairline {
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.10);
+    margin: 2px 2px;
+}
+
+/* ---- Floating Battery Rings (Zero Box Clutter) ---- */
+.lp-battery-row {
+    spacing: 6px;
+    padding: 2px 0;
+}
+
+.lp-bat-item {
+    spacing: 4px;
+    padding: 2px 0;
+}
+
+.lp-bat-tag {
+    font-size: 11px;
+    font-weight: 500;
+    color: rgba(235, 235, 245, 0.64);
+}
+
+/* ---- Gliding-Lens Capsule Segmented Controls ---- */
+.lp-seg-track {
+    padding: 3px;
+    border-radius: 999px;
+    background-color: rgba(0, 0, 0, 0.24);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.lp-seg-lens {
+    border-radius: 999px;
+    background-gradient-direction: vertical;
+    background-gradient-start: rgba(255, 255, 255, 0.26);
+    background-gradient-end: rgba(255, 255, 255, 0.13);
+    border: 1px solid rgba(255, 255, 255, 0.32);
+}
+
+.lp-seg-btn {
+    padding: 6px 8px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 500;
+    color: rgba(235, 235, 245, 0.66);
+    background-color: transparent;
+    border: none;
+    transition-duration: 140ms;
+}
+
+.lp-seg-btn:hover {
+    color: rgba(255, 255, 255, 0.92);
+}
+
+.lp-seg-btn:checked {
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.lp-mini-track {
+    padding: 2px;
+}
+
+.lp-mini-btn {
+    padding: 5px 6px;
+    font-size: 11.5px;
+}
+
+/* ---- 4-Mode Gliding-Lens Acoustic Dock ---- */
+.lp-dock-track {
+    padding: 4px;
+    border-radius: 20px;
+    background-color: rgba(0, 0, 0, 0.24);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.lp-dock-lens {
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.36);
+    transition-duration: 200ms;
+}
+
+.lp-lens-off {
+    background-gradient-direction: vertical;
+    background-gradient-start: rgba(235, 240, 250, 0.28);
+    background-gradient-end: rgba(200, 208, 224, 0.14);
+}
+
+.lp-lens-anc {
+    background-gradient-direction: vertical;
+    background-gradient-start: rgba(10, 132, 255, 0.56);
+    background-gradient-end: rgba(10, 132, 255, 0.28);
+    border-color: rgba(120, 188, 255, 0.56);
+}
+
+.lp-lens-trans {
+    background-gradient-direction: vertical;
+    background-gradient-start: rgba(64, 200, 224, 0.52);
+    background-gradient-end: rgba(48, 176, 199, 0.24);
+    border-color: rgba(128, 232, 244, 0.54);
+}
+
+.lp-lens-adapt {
+    background-gradient-direction: vertical;
+    background-gradient-start: rgba(124, 118, 255, 0.54);
+    background-gradient-end: rgba(56, 176, 248, 0.28);
+    border-color: rgba(168, 172, 255, 0.54);
+}
+
+.lp-dock-btn {
+    padding: 8px 4px 7px 4px;
+    border-radius: 16px;
+    background-color: transparent;
+    border: none;
+}
+
+.lp-dock-inner {
+    spacing: 4px;
+}
+
+.lp-dock-label {
+    font-size: 11px;
+    font-weight: 500;
+    color: rgba(235, 235, 245, 0.66);
+}
+
+.lp-dock-btn:checked .lp-dock-label {
+    font-weight: 600;
+    color: #ffffff;
+}
+
+/* ---- Multi-Select Cycle Chips ---- */
+.lp-cycle-chip {
+    padding: 5px 4px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 500;
+    color: rgba(235, 235, 245, 0.62);
+    background-color: transparent;
+    border: 1px solid transparent;
+    transition-duration: 140ms;
+}
+
+.lp-cycle-chip:hover {
+    color: #ffffff;
+}
+
+.lp-cycle-chip:checked {
+    font-weight: 600;
+    color: #ffffff;
+    border-color: rgba(255, 255, 255, 0.34);
+}
+
+.lp-chip-off:checked {
+    background-color: rgba(220, 226, 238, 0.24);
+}
+
+.lp-chip-anc:checked {
+    background-color: rgba(10, 132, 255, 0.44);
+}
+
+.lp-chip-trans:checked {
+    background-color: rgba(64, 200, 224, 0.40);
+}
+
+.lp-chip-adapt:checked {
+    background-color: rgba(114, 128, 255, 0.44);
+}
+
+/* ---- Flat HIG Settings Rows & Sliders ---- */
+.lp-settings-scroll {
+    max-height: 410px;
+}
+
+.lp-settings-box {
+    spacing: 6px;
+    padding-right: 4px;
+}
+
+.lp-sec-hdr {
+    font-size: 11px;
+    font-weight: 600;
+    color: rgba(235, 235, 245, 0.48);
+    padding: 8px 2px 2px 2px;
+}
+
+.lp-switch-row {
+    spacing: 12px;
+    padding: 4px 2px;
+}
+
+.lp-flat-block {
+    spacing: 7px;
+    padding: 4px 2px;
+}
+
+.lp-row-label {
+    font-size: 13px;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.94);
+}
+
+.lp-row-hint {
+    font-size: 11.5px;
+    font-weight: 400;
+    color: rgba(235, 235, 245, 0.56);
+}
+
+.lp-row-value {
+    font-size: 12px;
+    font-weight: 600;
+    color: #0a84ff;
+}
+
+.lp-glass-slider {
+    height: 20px;
+    -barlevel-height: 5px;
+    -barlevel-background-color: rgba(255, 255, 255, 0.16);
+    -barlevel-active-background-color: #0a84ff;
+    -slider-handle-radius: 8px;
+}

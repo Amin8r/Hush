@@ -1,0 +1,57 @@
+name: Build and Release Hush
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Validate extension files
+        run: |
+          python3 -m py_compile aap_helper.py
+          python3 -c "import json; d = json.load(open('metadata.json')); print('UUID:', d['uuid'])"
+
+      - name: Pack extension bundle
+        id: pack
+        run: |
+          UUID=$(python3 -c "import json; print(json.load(open('metadata.json'))['uuid'])")
+          chmod +x aap_helper.py
+          BUNDLE="${UUID}.shell-extension.zip"
+          zip -rq "$BUNDLE" \
+            metadata.json \
+            extension.js \
+            podCanvas.js \
+            dynamicIsland.js \
+            liquidGlass.js \
+            aap_helper.py \
+            stylesheet.css \
+            LICENSE \
+            assets/case.png \
+            assets/pod_left.png \
+            assets/pod_right.png
+          echo "bundle=$BUNDLE" >> "$GITHUB_OUTPUT"
+
+      - name: Publish GitHub Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="${GITHUB_REF_NAME}"
+          BUNDLE="${{ steps.pack.outputs.bundle }}"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" "$BUNDLE" --clobber
+          else
+            gh release create "$TAG" "$BUNDLE" \
+              --title "Hush $TAG" \
+              --generate-notes
+          fi

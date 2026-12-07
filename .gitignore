@@ -1,0 +1,21 @@
+# Build & release artifacts
+*.zip
+dist/
+
+# Release helper
+release_github.py
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Raw black-background source images (processed PNGs live in assets/)
+/case.png
+/pods.png
+
+# Editor & OS clutter
+.DS_Store
+*.swp
+.vscode/
+.idea/
